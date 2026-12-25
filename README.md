@@ -155,4 +155,4 @@ YouTubeSearchApp/
 ## 10. روابط التسليم
 
 - **GitHub:** https://github.com/moh79111/YouTubeSearchApp
-- **فيديو الشرح (Google Drive):** أضف الرابط هنا بعد رفع الفيديو ومشاركته بصلاحية *Anyone with the link → Viewer*.
+رابط الفيديو التوضيحي: https://drive.google.com/file/d/1olef3GuXLn5mq8VI1145LiwTVngVYSJV/view?usp=sharing
