@@ -1,0 +1,41 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Gradle build outputs and caches
+.gradle/
+build/
+**/build/
+.gradle.cache/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Local configuration and secrets (NEVER commit API keys)
+local.properties
+*.properties.local
+*.key
+*.jks
+*.keystore
+*.p12
+google-services.json
+
+# Android Studio / IntelliJ IDEA temporary and IDE-specific files
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+captures/
+navigation-editor/
+.layoutlib-preview
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak

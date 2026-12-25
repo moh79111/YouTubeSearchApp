@@ -1,0 +1,71 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Read local.properties (never committed to GitHub) so the API key stays private.
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file('local.properties')
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withInputStream { stream ->
+        localProperties.load(stream)
+    }
+}
+// Accept either YOUTUBE_API_KEY or youtube.api.key from local.properties (gitignored).
+def youtubeApiKey = (localProperties.getProperty('YOUTUBE_API_KEY')
+        ?: localProperties.getProperty('youtube.api.key', '')).trim()
+def escapedApiKey = youtubeApiKey.replace('\\', '\\\\').replace('"', '\\"')
+
+android {
+    namespace 'com.example.youtubevideosearch'
+    compileSdk 37
+    buildToolsVersion '36.0.0'
+
+    defaultConfig {
+        applicationId 'com.example.youtubevideosearch'
+        minSdk 23
+        targetSdk 37
+        versionCode 1
+        versionName '1.0'
+
+        // Expose the key from local.properties through BuildConfig at compile time.
+        buildConfigField 'String', 'YOUTUBE_API_KEY', "\"${escapedApiKey}\""
+    }
+
+    buildFeatures {
+        buildConfig = true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // AndroidX UI libraries
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.recyclerview:recyclerview:1.3.1'
+    implementation 'androidx.cardview:cardview:1.0.0'
+
+    // Networking: Retrofit + Gson converter + OkHttp
+    implementation 'com.squareup.retrofit2:retrofit:2.11.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.11.0'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.google.code.gson:gson:2.11.0'
+
+    // Image loading and caching
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.16.0'
+
+    // Local unit tests ( JVM )
+    testImplementation 'junit:junit:4.13.2'
+}

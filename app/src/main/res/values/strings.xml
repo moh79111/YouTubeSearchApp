@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">YouTube Video Search</string>
+    <string name="header_subtitle">Discover videos with the YouTube Data API</string>
+
+    <!-- Search screen labels -->
+    <string name="search_hint">Search for videos, topics, or channels…</string>
+    <string name="search_button">Search</string>
+    <string name="sort_label">Sort by</string>
+    <string name="duration_label">Duration</string>
+    <string name="thumbnail_description">Video thumbnail</string>
+    <string name="untitled_video">(Untitled video)</string>
+    <string name="unknown_channel">Unknown channel</string>
+    <string name="no_description">No description available.</string>
+    <string name="channel_date_format">%1$s  •  %2$s</string>
+    <string name="unknown_date">Unknown date</string>
+
+    <string-array name="sort_options">
+        <item>Relevance</item>
+        <item>View count</item>
+        <item>Rating</item>
+        <item>Upload date</item>
+    </string-array>
+
+    <string-array name="duration_options">
+        <item>Any duration</item>
+        <item>Short (&lt; 4 min)</item>
+        <item>Medium (4–20 min)</item>
+        <item>Long (&gt; 20 min)</item>
+    </string-array>
+
+    <!-- Empty / welcome states -->
+    <string name="state_welcome">Enter a keyword above to start searching YouTube videos.</string>
+    <string name="state_no_results">No videos found for %1$s.\nTry different keywords or change the sort and duration filters.</string>
+
+    <!-- Error states -->
+    <string name="error_empty_query">Please enter a search keyword before searching.</string>
+    <string name="error_no_internet">No internet connection. Please check your Wi-Fi or mobile data and try again.</string>
+    <string name="error_network_failure">The network request failed. Please try again in a moment.</string>
+    <string name="error_missing_api_key">The YouTube API key is missing or not configured. Add your key to local.properties (YOUTUBE_API_KEY) and rebuild the app.</string>
+    <string name="error_invalid_api_key">YouTube rejected the API key. Make sure the key is valid and the YouTube Data API v3 is enabled for it.</string>
+    <string name="error_quota_exceeded">YouTube API quota exceeded for this key. Please try again later or use a key with available quota.</string>
+    <string name="error_bad_request">YouTube could not process this request (HTTP %1$d). Try another keyword or filter.</string>
+    <string name="error_forbidden">Access to the YouTube API was denied (HTTP %1$d). Check your API key restrictions.</string>
+    <string name="error_not_found">The YouTube API endpoint was not found (HTTP %1$d).</string>
+    <string name="error_server_unavailable">YouTube is temporarily unavailable (HTTP %1$d). Please try again later.</string>
+    <string name="error_api_generic">An unexpected YouTube API error occurred (HTTP %1$d).</string>
+    <string name="error_unexpected_response">Received an unexpected response from YouTube. Please try again.</string>
+    <string name="error_no_browser">No app is available to open this video.</string>
+</resources>

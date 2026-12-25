@@ -1,0 +1,10 @@
+<resources>
+    <!-- Original dark-gray and red theme (not a copy of the official YouTube UI). -->
+    <style name="Theme.YouTubeVideoSearch" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/dark_gray</item>
+        <item name="colorPrimaryDark">@color/dark_gray_soft</item>
+        <item name="colorAccent">@color/app_red</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+</resources>
