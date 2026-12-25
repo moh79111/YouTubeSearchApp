@@ -64,7 +64,7 @@
 
 ```text
 YouTubeSearchApp/
-├── .gitignore                      # يستبعد local.properties وbuild و.cgradle والملفات الحساسة
+├── .gitignore                      # يستبعد local.properties وbuild و.gradle والملفات الحساسة
 ├── README.md                       # هذا الملف
 ├── build.gradle / settings.gradle / gradle.properties
 ├── gradlew / gradlew.bat + gradle/wrapper/
